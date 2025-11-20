@@ -1,3 +1,6 @@
+*{
+  margin: 10px;
+}
 :root{
   font-family: "Alice", serif;
   line-height: 150px;
@@ -17,14 +20,45 @@ margin: 48px auto;
 }
 img{
   border-radius: 16px;
+  width: 100%;
 }
 h1{
   line-height: 140%;
-  font-size: 140px;
+  font-size: 50px;
+  text-align: center;
+}
+ul{
+  padding-left: 30px;
+}
+p{
+  line-height: 25px;
+  font-size: 20px;
+  text-align: justify;
+  color: rgb(2, 9, 9);
+}
+
+#ingredients {
+  line-height: 25px;
+  font-size: 20px;
+  text-align: justify;
+  color: rgb(2, 9, 9);
 }
 h2{
   font-size: 24px;
 }
-h1, h2{
-  color: #291B1A;
+h1, h2, h3, h4 {
+  color: #532828;
+  line-height: 150%;
+}
+#recheio{
+  line-height: 25px;
+  font-size: 20px;
+  text-align: justify;
+  color: rgb(2, 9, 9);
+}
+#preparation{
+   line-height: 25px;
+  font-size: 20px;
+  text-align: justify;
+  color: rgb(2, 9, 9);
 }
